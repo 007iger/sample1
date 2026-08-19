@@ -11,4 +11,35 @@ html, body {
 body {
   display: grid;
   place-content: center;
+  font-family: "Hiragino Kaku Gothic ProN", "Segoe UI", sans-serif;
+  background: #f4f6ff;
+  color: #222;
+}
+
+.card {
+  max-width: 480px;
+  padding: 32px 40px;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(60, 70, 120, 0.12);
+  text-align: center;
+}
+
+.eyebrow {
+  color: #4f6df5;
+  font-weight: 700;
+  font-size: 0.9rem;
+  margin-bottom: 8px;
+}
+
+#welcomeMessage {
+  font-size: 1.6rem;
+  margin: 8px 0 16px;
+}
+
+.hint {
+  margin-top: 20px;
+  font-size: 0.85rem;
+  color: #666;
+  line-height: 1.7;
 }
